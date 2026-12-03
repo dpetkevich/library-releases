@@ -3,6 +3,14 @@
   <channel>
     <title>Library</title>
     <item>
+      <title>0.5</title>
+      <pubDate>Thu, 03 Dec 2026 20:19:55 GMT</pubDate>
+      <sparkle:version>202612031218</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/dpetkevich/library-releases/releases/download/v0.5/Library-0.5.dmg" sparkle:edSignature="7JUNN5xq3PrgrZUamMM+23mBBHAlbhcT3uAV0VbGjOUUIyrQ0LrVL69FhQz7aZ/eeAWwtM+GQ+I4i+sjj0d1BA==" length="3664617" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.4</title>
       <pubDate>Thu, 03 Dec 2026 20:00:57 GMT</pubDate>
       <sparkle:version>202612031158</sparkle:version>
