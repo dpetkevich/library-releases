@@ -3,6 +3,15 @@
   <channel>
     <title>Library</title>
     <item>
+      <title>1.2.1</title>
+      <pubDate>Thu, 10 Dec 2026 17:27:35 GMT</pubDate>
+      <sparkle:version>202612100926</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[What a stretch was spent on is said only when the window titles cover at least half of it.]]></description>
+      <enclosure url="https://github.com/dpetkevich/library-releases/releases/download/v1.2.1/Library-1.2.1.dmg" sparkle:edSignature="STfJrh3zg4JPscjOajTUS6LsUGQ8TEiqRj+RXod/Y5AfiFETJFJxCwJg5YDOnzOgm/ZVhjIgreukElh5kkI5DQ==" length="4193002" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.2</title>
       <pubDate>Thu, 10 Dec 2026 05:06:44 GMT</pubDate>
       <sparkle:version>202612092105</sparkle:version>
