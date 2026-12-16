@@ -3,6 +3,15 @@
   <channel>
     <title>Library</title>
     <item>
+      <title>1.3.1</title>
+      <pubDate>Wed, 16 Dec 2026 04:13:26 GMT</pubDate>
+      <sparkle:version>202612152009</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[The coach starts speaking as soon as his words appear, and the button says Return.]]></description>
+      <enclosure url="https://github.com/dpetkevich/library-releases/releases/download/v1.3.1/Library-1.3.1.dmg" sparkle:edSignature="RulynLLQ0IXFp6O8TG7soyZ+uIZVEz2sbvnPrQm7K0D3+eIBC/U+Vr47YDs1c0FoSAxPZtozUNtqfe/FDFZ/BQ==" length="15682324" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.3</title>
       <pubDate>Wed, 16 Dec 2026 03:31:38 GMT</pubDate>
       <sparkle:version>202612151929</sparkle:version>
