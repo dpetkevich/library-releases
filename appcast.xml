@@ -3,6 +3,15 @@
   <channel>
     <title>Library</title>
     <item>
+      <title>1.3.3</title>
+      <pubDate>Wed, 16 Dec 2026 17:05:02 GMT</pubDate>
+      <sparkle:version>202612160903</sparkle:version>
+      <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[The coach asks about yesterday's one thing, or just how yesterday went, and no longer turns a passing remark into a goal.]]></description>
+      <enclosure url="https://github.com/dpetkevich/library-releases/releases/download/v1.3.3/Library-1.3.3.dmg" sparkle:edSignature="drImNcbRC6T1lCsq0SoVp9UIVKma8L5i13jX9NWJ689DVE067OsXdlVW/2eSoJC9lj5xHD9fIZyUNTr6gBdtDA==" length="15695124" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.3.2</title>
       <pubDate>Wed, 16 Dec 2026 04:48:32 GMT</pubDate>
       <sparkle:version>202612152047</sparkle:version>
