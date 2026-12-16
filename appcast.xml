@@ -3,6 +3,15 @@
   <channel>
     <title>Library</title>
     <item>
+      <title>1.3</title>
+      <pubDate>Wed, 16 Dec 2026 03:31:38 GMT</pubDate>
+      <sparkle:version>202612151929</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[A coach that runs on your Mac, a smoother setup, and daily numbers are now off unless you turn them on.]]></description>
+      <enclosure url="https://github.com/dpetkevich/library-releases/releases/download/v1.3/Library-1.3.dmg" sparkle:edSignature="Nbpof6MfvvcLpiI/Gna0vFMg10mY1yRaz9/pTEmSGhu/N8mKEXb/u7TBugapR2uWRCTF1ZUtWHpQC2UkKBfdCw==" length="15676691" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.2.1</title>
       <pubDate>Thu, 10 Dec 2026 17:27:35 GMT</pubDate>
       <sparkle:version>202612100926</sparkle:version>
